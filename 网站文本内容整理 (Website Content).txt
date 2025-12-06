@@ -1,0 +1,202 @@
+网站文本内容整理 (Website Content)
+
+1. 基础信息 (Basic Info)
+
+[CN] 中文版
+
+姓名: Xiaotian Liu (刘小天)
+
+职位: 新媒体艺术、空间体验设计
+邮箱: liuxiaotian040713@gmail.com
+
+导航栏: 关于 (About), 技能 (Skills), 项目 (Projects), 联系 (Contact)
+
+[EN] English Version
+
+Name: Xiaotian Liu
+
+Role: Visual Design / Brand Design
+
+Email: liuxiaotian040713@gmail.com
+
+Nav: About, Skills, Projects, Contact
+
+2. 首页 Hero & 关于 (Hero & About)
+
+[CN]
+
+标题: 逻辑构建设计，视觉传递价值。
+
+副标题: 我是一名专注于艺术与科技交叉领域的视觉设计师。
+
+按钮: 查看作品
+
+关于我: 就读于深圳技术大学艺术与科技专业（2023-2027）。作为团队的核心驱动力，我习惯从前期调研到落地把控整体方向。我相信设计不仅是视觉形式，更是一种清晰而有力的表达。
+
+教育背景: 深圳技术大学 / 艺术与科技专业 本科 / 2023.09 - 2027.06
+
+[EN]
+
+Title: Design with Logic, Move with Vision.
+
+Subtitle: I am a Visual Designer focusing on the intersection of Art & Technology.
+
+Button: View Work
+
+About Me: I am currently studying Art & Technology at Shenzhen Technology University (2023-2027). As a core driver in teams, I control the direction from concept to execution with a high sense of responsibility. I believe design is not just visual form, but a clear and powerful expression.
+
+Education: Shenzhen Technology University / Bachelor of Art & Technology / 2023.09 - 2027.06
+
+3. 核心技能 (Technical Skills)
+
+[CN]
+
+平面视觉: 熟练掌握 Adobe Creative Suite(Ps, Ai, Id, Ae, Pr) 及 Figma 等设计软件，能独立完成平面、动效与视觉系统设计。
+
+三维设计: 能使用 Blender、SU、CAD 进行空间场景搭建与三维渲染，具备空间想象力与建模能力。
+
+AIGC: 熟悉即梦、海螺、可灵等 AIGC 创作工具，具备 AI Agent 工作流搭建与辅助设计能力。
+
+项目管理: 多次担任组织团队与项目总策划经验，熟悉 Notion、飞书等写作工具，能高效地组织工作汇报与执行。
+
+交互设计: 熟练掌握 TouchDesigner、Arduino IDE 以及 ESP32 开发板等交互硬件与软件的使用。
+
+语言能力: 英语 CET-4，IELTS 备考中，具备流畅的中英文展示与沟通能力。
+
+[EN]
+
+Visual Design: Proficient in Adobe Creative Suite and Figma for graphic and motion design.
+
+3D Design: Able to use Blender, SU, and CAD for spatial scene construction and rendering.
+
+AIGC: Familiar with AIGC tools. Experienced in building AI Agent workflows.
+
+Management: Experienced in team organization and project planning.
+
+Interaction: Proficient in TouchDesigner and Arduino for interactive installations.
+
+Languages: Bilingual (Chinese/English) presentation and communication.
+
+4. 精选作品详情 (Selected Works)
+
+项目 1: 浮息 (Floating Breath)
+
+[CN]
+
+简介: 基于声光交互的生态警示装置。
+
+引用: “曾经斑斓的‘海底热带雨林’，正在变成一片死寂的白色荒原。”
+
+关键词: 生态艺术 / 声光交互 / 数据可视化
+
+项目概况: 《浮息》是一件通过声音数据驱动光效变化的沉浸式装置。作品以“珊瑚白化”为生态隐喻，利用参数化设计构建实体形态，并通过实时声光交互系统，将无形的环境噪音转化为具象的视觉警示。《浮息》截取了珊瑚生命中最悲壮的一刻——白化。我们将装置设计为层层堆叠的骨骼形态，赋予它光的呼吸。然而，这种美丽是脆弱的。就像珊瑚无法承受升温的海水，装置也无法承受嘈杂的人声。当色彩随着噪音褪去，留下的只有刺眼的苍白。这不仅是视觉上的冲击，更是对人类中心主义的一记无声警钟。
+
+交互机制:
+
+常态（生机）：装置内部的LED灯带呈现波浪状的动态色彩流转，模拟健康珊瑚的呼吸与律动。
+
+触发（干扰）：搭载声音传感器实时监测环境声压级。当外界噪音超过预设阈值（模拟人类活动的侵扰）时，触发“白化”算法。
+
+反馈（警示）：灯光瞬间由彩转冷白，色彩饱和度随噪音强度同步衰减，直至完全苍白。这种即时的视觉反馈，迫使观众直观感受到自身行为对生态系统的冲击。
+
+形态构造: 主体采用层积结构，由多层透明亚克力板沿光轴垂直堆叠。每层轮廓经过参数化计算与激光切割，在空间中形成模拟珊瑚骨骼的有机网络，既保留了工业材料的现代感，又复刻了生物的脆弱肌理。
+
+我的职责:
+
+主美术与造型：设计装置的参数化形态及堆叠结构。
+
+交互与灯光设计：编写声光联动程序，定义色彩变化的逻辑与节奏。
+
+[EN]
+
+Desc: An immersive sound-light interactive installation themed on the ocean ecological crisis.
+
+Quote: "The once colorful 'underwater rainforest' is turning into a dead white wasteland..."
+
+Overview: "Floating Breath" captures the most tragic moment of coral life—bleaching. We designed the installation as a layered skeletal form, endowing it with the breath of light. However, this beauty is fragile. Just as corals cannot withstand warming seas, the installation cannot bear noisy human voices. When colors fade with noise, only blinding whiteness remains. This is not just a visual shock, but a silent alarm against anthropocentrism.
+
+My Role: Art Direction & Modeling, Interaction & Lighting.
+
+项目 2: 今日方知我是我 (Self-Realization)
+
+[CN]
+
+简介: 探索科技伦理与自我意识边界的沉浸式交互装置。
+
+引用: “当技术成为肢体的延伸，灵魂是否依然独立？”
+
+关键词: 赛博格 / 机械伦理 / 沉浸式叙事
+
+项目概况: 这是一个关于未来生存状态的寓言。受《人生切割术》与赛博格理论的启发，我在“数字水族馆”中构建了一个被代码与监视器包裹的实验场域。本项目是一个探索科技伦理与自我意识边界的沉浸式交互装置。通过编程赋予冰冷的机械臂以“自省”的动态，模拟人机共生下的迷茫与觉醒。这不仅是一件装置，更是一次对数字时代自我意识边界的物理拷问。
+
+设计策略: 作品采用思辨设计的方法，将观众置于一个“被观察”与“自我观察”的双重空间。视觉上，我确立了冷峻的工业美学风格；技术上，利用机械臂的机械运动、TFT屏幕的信息流与LED灯带的呼吸感，模拟出一个半生物半机械的“赛博格”生命体，引发观众对于“我是谁”的终极哲学反思。
+
+我的职责:
+
+项目统筹：负责团队分工管理及对外项目汇报。
+
+视觉主导：负责装置的3D建模设计、宣传片的分镜拍摄与剪辑。
+
+创意编程与硬件：参与核心交互开发，编写代码驱动机械臂运动轨迹。
+
+主要成果: 作品成功入选并在深圳坪山展览馆面向公众展出。
+
+[EN]
+
+Desc: A speculative design installation exploring cyber-ethics and self-consciousness.
+
+Quote: "When technology becomes an extension of the limb, does the soul remain independent?"
+
+Overview: This is a fable about future survival states. Inspired by "Severance" and Cyborg theory, I constructed an experimental field wrapped in code and monitors in the "Digital Aquarium". By programming cold robotic arms with "introspective" dynamics, it simulates the confusion and awakening under human-machine symbiosis.
+
+My Role: Project Coordination, Visual Lead, Creative Coding.
+
+项目 3: UNIQLO: C 快闪店 (UNIQLO: C Concept)
+
+[CN]
+
+简介: 致敬粗野主义美学的优衣库秋冬概念快闪店设计。
+
+引用: “在混凝土的森林中，寻找流动的诗意。”
+
+关键词: 商业空间 / 粗野主义 / 品牌体验
+
+项目背景: 基于 UNIQLO: C 系列新品发布，我们将设计师 Clare Waight Keller 的“流动现代感”与优衣库核心的“LifeWear（服饰人生）”哲学相结合，旨在打造一个既能展示新品，又能传递品牌美学的沉浸式零售体验空间。
+
+设计理念: 致敬伦敦巴比肯艺术中心，我们将粗野主义建筑的“诚实”引入零售空间，提炼出“粗犷、秩序、实用”三大核心关键词：
+
+粗犷：运用混凝土与原始肌理材质，隐喻城市生活的真实质感。
+
+秩序：提取建筑中的几何线条构建陈列系统，呼应服装剪裁的理性美学。
+
+实用：回归穿衣本质，通过功能性的动线规划，引导消费者探索“如何在秋冬舒适而体面地生活”。
+
+我的职责: 空间规划、主视觉设计 (VI) 以及项目统筹。
+
+[EN]
+
+Desc: Roughness, Order, Utility - A Brutalist inspired retail space experience.
+
+Quote: "Finding flowing poetry in the concrete forest."
+
+Context: Based on the UNIQLO: C new collection launch, we combined designer Clare Waight Keller's "fluid modernity" with Uniqlo's core "LifeWear" philosophy to create an immersive retail experience space.
+
+My Role: Space Planning, Visual Identity Design, Project Coordination.
+
+5. 页脚 (Footer)
+
+[CN]
+
+标题: 保持联系
+
+社交媒体: 关注我 (YouTube, Instagram, Bilibili)
+
+跑马灯: 刘小天 LILSKY
+
+[EN]
+
+Title: Get in Touch
+
+Socials: Follow Me
+
+Marquee: 刘小天 LILSKY

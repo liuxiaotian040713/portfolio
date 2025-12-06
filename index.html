@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiaotian Liu - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+    <!-- 开屏动画 -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-circle" id="loadingCircle">
+            <div class="loading-percentage" id="loadingPercentage">0%</div>
+        </div>
+        <div class="loading-text" id="loadingText">
+            <span data-lang="cn">欢迎</span>
+            <span data-lang="en" class="hidden">Huan Ying</span>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span data-lang="cn">刘小天</span>
+                <span data-lang="en" class="hidden">Xiaotian Liu</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" data-section="about" data-lang="cn">关于</a><a href="#home" data-section="about" data-lang="en" class="hidden">About</a></li>
+                <li><a href="#skills" data-section="skills" data-lang="cn">技能</a><a href="#skills" data-section="skills" data-lang="en" class="hidden">Skills</a></li>
+                <li><a href="#projects" data-section="projects" data-lang="cn">项目</a><a href="#projects" data-section="projects" data-lang="en" class="hidden">Projects</a></li>
+                <li><a href="#contact" data-section="contact" data-lang="cn">联系</a><a href="#contact" data-section="contact" data-lang="en" class="hidden">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="lang-toggle" id="langToggle">
+                    <span data-lang="cn">EN</span>
+                    <span data-lang="en" class="hidden">中</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页 Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="fluid-gradient-container">
+            <canvas id="fluidCanvas"></canvas>
+        </div>
+        <div class="hero-overlay">
+            <h1 class="hero-title">PORTFOLIO</h1>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- 关于我 Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="cn">关于我</span>
+                <span data-lang="en" class="hidden">About Me</span>
+            </h2>
+            <div class="about-content">
+                <div class="about-text parallax-element" data-speed="0.6">
+                    <p class="about-description">
+                        <span data-lang="cn">就读于深圳技术大学艺术与科技专业（2023-2027）。作为团队的核心驱动力，我习惯从前期调研到落地把控整体方向。我相信设计不仅是视觉形式，更是一种清晰而有力的表达。</span>
+                        <span data-lang="en" class="hidden">I am currently studying Art & Technology at Shenzhen Technology University (2023-2027). As a core driver in teams, I control the direction from concept to execution with a high sense of responsibility. I believe design is not just visual form, but a clear and powerful expression.</span>
+                    </p>
+                    <div class="education">
+                        <h3>
+                            <span data-lang="cn">教育背景</span>
+                            <span data-lang="en" class="hidden">Education</span>
+                        </h3>
+                        <p>
+                            <span data-lang="cn">深圳技术大学 / 艺术与科技专业 本科 / 2023.09 - 2027.06</span>
+                            <span data-lang="en" class="hidden">Shenzhen Technology University / Bachelor of Art & Technology / 2023.09 - 2027.06</span>
+                        </p>
+                    </div>
+                    <div class="awards">
+                        <h3>
+                            <span data-lang="cn">在校奖项</span>
+                            <span data-lang="en" class="hidden">Awards</span>
+                        </h3>
+                        <ul class="awards-list">
+                            <li>
+                                <span data-lang="cn">院级一等奖学金</span>
+                                <span data-lang="en" class="hidden">First Prize Scholarship (School Level)</span>
+                            </li>
+                            <li>
+                                <span data-lang="cn">未来设计师NCDA数字艺术大赛国赛一等奖</span>
+                                <span data-lang="en" class="hidden">National First Prize, NCDA Digital Art Competition</span>
+                            </li>
+                            <li>
+                                <span data-lang="cn">未来设计师AIGC产教融合大赛国赛二等奖</span>
+                                <span data-lang="en" class="hidden">National Second Prize, Future Designers AIGC Competition</span>
+                            </li>
+                            <li>
+                                <span data-lang="cn">蓝桥杯数字设计大赛三等奖</span>
+                                <span data-lang="en" class="hidden">Third Prize, Lanqiao Cup Digital Design Competition</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 我的设计理念 Section -->
+    <section class="design-principles-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="cn">设计理念</span>
+                <span data-lang="en" class="hidden">Design Philosophy</span>
+            </h2>
+            <div class="animated-menu-container">
+                <ul class="animated-menu">
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">我平时喜欢</span>
+                            <span class="text-bottom">我平时喜欢</span>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">把想法画出来再验证</span>
+                            <span class="text-bottom">把想法画出来再验证</span>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">看到问题就想立刻动手改</span>
+                            <span class="text-bottom">看到问题就想立刻动手改</span>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">对工具和流程总想试新东西</span>
+                            <span class="text-bottom">对工具和流程总想试新东西</span>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">遇到不懂的技术会想办法拆开学</span>
+                            <span class="text-bottom">遇到不懂的技术会想办法拆开学</span>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <div class="text-wrapper">
+                            <span class="text-top">设计时关注逻辑比风格更多一点</span>
+                            <span class="text-bottom">设计时关注逻辑比风格更多一点</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心技能 Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="cn">核心技能</span>
+                <span data-lang="en" class="hidden">Technical Skills</span>
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">🎨</div>
+                        <h3>
+                            <span data-lang="cn">平面视觉</span>
+                            <span data-lang="en" class="hidden">Visual Design</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">熟练掌握 Adobe Creative Suite(Ps, Ai, Id, Ae, Pr) 及 Figma 等设计软件，能独立完成平面、动效与视觉系统设计。</span>
+                            <span data-lang="en" class="hidden">Proficient in Adobe Creative Suite and Figma for graphic and motion design.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">🎬</div>
+                        <h3>
+                            <span data-lang="cn">三维设计</span>
+                            <span data-lang="en" class="hidden">3D Design</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">能使用 Blender、SU、CAD 进行空间场景搭建与三维渲染，具备空间想象力与建模能力。</span>
+                            <span data-lang="en" class="hidden">Able to use Blender, SU, and CAD for spatial scene construction and rendering.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">🤖</div>
+                        <h3>
+                            <span data-lang="cn">AIGC</span>
+                            <span data-lang="en" class="hidden">AIGC</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">熟悉即梦、海螺、可灵等 AIGC 创作工具，具备 AI Agent 工作流搭建与辅助设计能力。</span>
+                            <span data-lang="en" class="hidden">Familiar with AIGC tools. Experienced in building AI Agent workflows.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">📊</div>
+                        <h3>
+                            <span data-lang="cn">项目管理</span>
+                            <span data-lang="en" class="hidden">Management</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">多次担任组织团队与项目总策划经验，熟悉 Notion、飞书等写作工具，能高效地组织工作汇报与执行。</span>
+                            <span data-lang="en" class="hidden">Experienced in team organization and project planning.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">⚡</div>
+                        <h3>
+                            <span data-lang="cn">交互设计</span>
+                            <span data-lang="en" class="hidden">Interaction</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">熟练掌握 TouchDesigner、Arduino IDE 以及 ESP32 开发板等交互硬件与软件的使用。</span>
+                            <span data-lang="en" class="hidden">Proficient in TouchDesigner and Arduino for interactive installations.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="skill-card parallax-element" data-speed="0.7">
+                    <div class="skill-header">
+                        <div class="skill-icon">🌐</div>
+                        <h3>
+                            <span data-lang="cn">语言能力</span>
+                            <span data-lang="en" class="hidden">Languages</span>
+                        </h3>
+                    </div>
+                    <div class="skill-details">
+                        <p>
+                            <span data-lang="cn">英语 CET-4，IELTS 备考中，具备流畅的中英文展示与沟通能力。</span>
+                            <span data-lang="en" class="hidden">Bilingual (Chinese/English) presentation and communication.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 我的作品 Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="cn">我的作品</span>
+                <span data-lang="en" class="hidden">Selected Works</span>
+            </h2>
+            <div class="projects-timeline">
+                <!-- 时间轴 -->
+                <div class="timeline-line"></div>
+                
+                <!-- 项目 1: 浮息 -->
+                <div class="project-item" data-project="1">
+                    <div class="timeline-date">2025.9</div>
+                    <div class="project-content">
+                        <div class="project-thumbnail parallax-element" data-speed="0.8">
+                            <div class="thumbnail-image">
+                                <img src="https://i.postimg.cc/vDrZSdQH/fu1.jpg" alt="浮息" class="project-img">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="thumbnail-title">
+                                <span data-lang="cn">浮息</span>
+                                <span data-lang="en" class="hidden">Floating Breath</span>
+                            </div>
+                            <div class="thumbnail-description">
+                                <span data-lang="cn">基于珊瑚白化的声光交互装置</span>
+                                <span data-lang="en" class="hidden">Eco Art / Sound-Light Interaction / Data Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 详情数据 -->
+                    <div class="project-detail-data" style="display: none;">
+                        <div class="detail-hero-image">
+                            <img src="https://i.postimg.cc/vDrZSdQH/fu1.jpg" alt="浮息">
+                        </div>
+                        <div class="detail-title">
+                            <span data-lang="cn">浮息</span>
+                            <span data-lang="en" class="hidden">Floating Breath</span>
+                        </div>
+                        <div class="detail-tags">
+                            <span data-lang="cn">生态艺术 / 声光交互 / 数据可视化</span>
+                            <span data-lang="en" class="hidden">Eco Art / Sound-Light Interaction / Data Visualization</span>
+                        </div>
+                        <div class="detail-info-box">
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">My Role</span>
+                                </div>
+                                <div class="info-value">
+                                    <span data-lang="cn">主美术与造型 / 交互与灯光设计</span>
+                                    <span data-lang="en" class="hidden">Art Direction & Modeling / Interaction & Lighting</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Duration</span>
+                                </div>
+                                <div class="info-value">2025.09 - 2025.10</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Tools</span>
+                                </div>
+                                <div class="info-tools">
+                                    <span class="tool-tag">Blender</span>
+                                    <span class="tool-tag">Arduino</span>
+                                    <span class="tool-tag">TouchDesigner</span>
+                                    <span class="tool-tag">Rhino</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-quote">
+                            <span data-lang="cn">"曾经斑斓的'海底热带雨林'，正在变成一片死寂的白色荒原。"</span>
+                            <span data-lang="en" class="hidden">"The once colorful 'underwater rainforest' is turning into a dead white wasteland..."</span>
+                        </div>
+                        <div class="detail-content">
+                            <div class="magazine-layout">
+                                <div class="magazine-image full-width">
+                                    <img src="https://i.postimg.cc/bsqN7FJq/fu2.jpg" alt="浮息项目图片">
+                                </div>
+                                <div class="magazine-text">
+                                    <p>
+                                        <span data-lang="cn">《浮息》是一件通过声音数据驱动光效变化的沉浸式装置。作品以"珊瑚白化"为生态隐喻，利用参数化设计构建实体形态，并通过实时声光交互系统，将无形的环境噪音转化为具象的视觉警示。</span>
+                                        <span data-lang="en" class="hidden">"Floating Breath" is an immersive installation that uses sound data to drive light effects. The work uses "coral bleaching" as an ecological metaphor, constructing physical forms through parametric design and transforming invisible environmental noise into concrete visual warnings through a real-time sound-light interactive system.</span>
+                                    </p>
+                                </div>
+                                <div class="magazine-layout-two">
+                                    <div class="magazine-image">
+                                        <img src="https://i.postimg.cc/PNW5FktN/fu3.jpg" alt="浮息项目图片">
+                                    </div>
+                                    <div class="magazine-text">
+                                        <p>
+                                            <span data-lang="cn">《浮息》截取了珊瑚生命中最悲壮的一刻——白化。我们将装置设计为层层堆叠的骨骼形态，赋予它光的呼吸。然而，这种美丽是脆弱的。</span>
+                                            <span data-lang="en" class="hidden">"Floating Breath" captures the most tragic moment of coral life—bleaching. We designed the installation as a layered skeletal form, endowing it with the breath of light. However, this beauty is fragile.</span>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="magazine-text">
+                                    <p>
+                                        <span data-lang="cn">当色彩随着噪音褪去，留下的只有刺眼的苍白。这不仅是视觉上的冲击，更是对人类中心主义的一记无声警钟。主美术与造型：设计装置的参数化形态及堆叠结构。交互与灯光设计：编写声光联动程序，定义色彩变化的逻辑与节奏。</span>
+                                        <span data-lang="en" class="hidden">When colors fade with noise, only blinding whiteness remains. This is not just a visual shock, but a silent alarm against anthropocentrism. Art Direction & Modeling: Designing the parametric form and stacked structure of the installation. Interaction & Lighting: Writing sound-light linkage programs, defining the logic and rhythm of color changes.</span>
+                                    </p>
+                                </div>
+                                <div class="magazine-image">
+                                    <img src="https://i.postimg.cc/w79TCbvg/fu4.jpg" alt="浮息项目图片">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目 2: 今日方知我是我 -->
+                <div class="project-item" data-project="2">
+                    <div class="timeline-date">2025.7</div>
+                    <div class="project-content">
+                        <div class="project-thumbnail parallax-element" data-speed="0.8">
+                            <div class="thumbnail-image">
+                                <img src="https://i.postimg.cc/rds9QJWh/wo1.jpg" alt="今日方知我是我" class="project-img">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="thumbnail-title">
+                                <span data-lang="cn">今日方知我是我</span>
+                                <span data-lang="en" class="hidden">Self-Realization</span>
+                            </div>
+                            <div class="thumbnail-description">
+                                <span data-lang="cn">探索科技伦理与自我意识的沉浸式交互装置</span>
+                                <span data-lang="en" class="hidden">Cyborg / Cyber Ethics / Immersive Narrative</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-detail-data" style="display: none;">
+                        <div class="detail-hero-image">
+                            <img src="https://i.postimg.cc/rds9QJWh/wo1.jpg" alt="今日方知我是我">
+                        </div>
+                        <div class="detail-title">
+                            <span data-lang="cn">今日方知我是我</span>
+                            <span data-lang="en" class="hidden">Self-Realization</span>
+                        </div>
+                        <div class="detail-tags">
+                            <span data-lang="cn">赛博格 / 机械伦理 / 沉浸式叙事</span>
+                            <span data-lang="en" class="hidden">Cyborg / Cyber Ethics / Immersive Narrative</span>
+                        </div>
+                        <div class="detail-info-box">
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">My Role</span>
+                                </div>
+                                <div class="info-value">
+                                    <span data-lang="cn">项目统筹 / 视觉主导 / 创意编程</span>
+                                    <span data-lang="en" class="hidden">Project Coordination / Visual Lead / Creative Coding</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Duration</span>
+                                </div>
+                                <div class="info-value">2025.07 - 2025.08</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Tools</span>
+                                </div>
+                                <div class="info-tools">
+                                    <span class="tool-tag">Blender</span>
+                                    <span class="tool-tag">Arduino</span>
+                                    <span class="tool-tag">Premiere</span>
+                                    <span class="tool-tag">After Effects</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-quote">
+                            <span data-lang="cn">"当技术成为肢体的延伸，灵魂是否依然独立？"</span>
+                            <span data-lang="en" class="hidden">"When technology becomes an extension of the limb, does the soul remain independent?"</span>
+                        </div>
+                        <div class="detail-content">
+                            <div class="magazine-layout-alt">
+                                <div class="magazine-text intro">
+                                    <p>
+                                        <span data-lang="cn">这是一个关于未来生存状态的寓言。受《人生切割术》与赛博格理论的启发，我在"数字水族馆"中构建了一个被代码与监视器包裹的实验场域。</span>
+                                        <span data-lang="en" class="hidden">This is a fable about future survival states. Inspired by "Severance" and Cyborg theory, I constructed an experimental field wrapped in code and monitors in the "Digital Aquarium".</span>
+                                    </p>
+                                </div>
+                                <div class="image-grid">
+                                    <div class="grid-item large">
+                                        <img src="https://i.postimg.cc/rds9QJWv/wo2.jpg" alt="今日方知我是我项目图片">
+                                    </div>
+                                    <div class="grid-item small">
+                                        <img src="https://i.postimg.cc/Y40xb3g5/wo3.jpg" alt="今日方知我是我项目图片">
+                                    </div>
+                                    <div class="grid-item">
+                                        <img src="https://i.postimg.cc/hJv0prTW/wo5.jpg" alt="今日方知我是我项目图片">
+                                    </div>
+                                </div>
+                                <div class="magazine-text">
+                                    <p>
+                                        <span data-lang="cn">本项目是一个探索科技伦理与自我意识边界的沉浸式交互装置。通过编程赋予冰冷的机械臂以"自省"的动态，模拟人机共生下的迷茫与觉醒。</span>
+                                        <span data-lang="en" class="hidden">This project is an immersive interactive installation exploring the boundaries of technology ethics and self-consciousness. By programming cold robotic arms with "introspective" dynamics, it simulates confusion and awakening under human-machine symbiosis.</span>
+                                    </p>
+                                </div>
+                                <div class="magazine-text highlight">
+                                    <p>
+                                        <span data-lang="cn">这不仅是一件装置，更是一次对数字时代自我意识边界的物理拷问。项目统筹：负责团队分工管理及对外项目汇报。视觉主导：负责装置的3D建模设计、宣传片的分镜拍摄与剪辑。创意编程与硬件：参与核心交互开发，编写代码驱动机械臂运动轨迹。</span>
+                                        <span data-lang="en" class="hidden">This is not just an installation, but a physical interrogation of the boundaries of self-consciousness in the digital age. Project Coordination: Responsible for team division management and external project reporting. Visual Lead: Responsible for the 3D modeling design of the installation, storyboard shooting and editing of promotional videos. Creative Coding & Hardware: Participated in core interaction development, writing code to drive robotic arm motion trajectories.</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目 3: UNIQLO: C 快闪店 -->
+                <div class="project-item" data-project="3">
+                    <div class="timeline-date">2024.12</div>
+                    <div class="project-content">
+                        <div class="project-thumbnail parallax-element" data-speed="0.8">
+                            <div class="thumbnail-image">
+                                <img src="https://i.postimg.cc/w75Fv3gP/uni1.png" alt="UNIQLO: C" class="project-img">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="thumbnail-title">
+                                <span data-lang="cn">UNIQLO: C 快闪店</span>
+                                <span data-lang="en" class="hidden">UNIQLO: C Concept</span>
+                            </div>
+                            <div class="thumbnail-description">
+                                <span data-lang="cn">致敬粗野主义美学的优衣库秋冬概念快闪店设计</span>
+                                <span data-lang="en" class="hidden">Retail Space / Brutalism / Brand Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-detail-data" style="display: none;">
+                        <div class="detail-hero-image">
+                            <img src="https://i.postimg.cc/w75Fv3gP/uni1.png" alt="UNIQLO: C">
+                        </div>
+                        <div class="detail-title">
+                            <span data-lang="cn">UNIQLO: C 快闪店</span>
+                            <span data-lang="en" class="hidden">UNIQLO: C Concept Store</span>
+                        </div>
+                        <div class="detail-tags">
+                            <span data-lang="cn">商业空间 / 粗野主义 / 品牌体验</span>
+                            <span data-lang="en" class="hidden">Retail Space / Brutalism / Brand Experience</span>
+                        </div>
+                        <div class="detail-info-box">
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">My Role</span>
+                                </div>
+                                <div class="info-value">
+                                    <span data-lang="cn">空间规划 / 主视觉设计 / 项目统筹</span>
+                                    <span data-lang="en" class="hidden">Space Planning / Visual Identity Design / Project Coordination</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Duration</span>
+                                </div>
+                                <div class="info-value">2024.12 - 2025.01</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">
+                                    <span data-lang="cn"> </span>
+                                    <span data-lang="en" class="hidden">Tools</span>
+                                </div>
+                                <div class="info-tools">
+                                    <span class="tool-tag">Rhino</span>
+                                    <span class="tool-tag">Illustrator</span>
+                                    <span class="tool-tag">Photoshop</span>
+                                    <span class="tool-tag">Enscape</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-quote">
+                            <span data-lang="cn">"在混凝土的森林中，寻找流动的诗意。"</span>
+                            <span data-lang="en" class="hidden">"Finding flowing poetry in the concrete forest."</span>
+                        </div>
+                        <div class="detail-content">
+                            <div class="magazine-layout-brutal">
+                                <div class="brutal-header">
+                                    <div class="magazine-text">
+                                        <p>
+                                            <span data-lang="cn">致敬伦敦巴比肯艺术中心，我们将粗野主义建筑的"诚实"引入零售空间，提炼出"粗犷、秩序、实用"三大核心关键词。</span>
+                                            <span data-lang="en" class="hidden">Paying tribute to the Barbican Centre in London, we introduced the "honesty" of Brutalist architecture into retail spaces, extracting three core keywords: "roughness, order, utility".</span>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="brutal-content">
+                                    <div class="magazine-image side-by-side">
+                                        <img src="https://i.postimg.cc/21zGBmSg/uni2.jpg" alt="UNIQLO: C项目图片">
+                                    </div>
+                                    <div class="brutal-principles">
+                                        <div class="principle-item">
+                                            <h4>粗犷</h4>
+                                            <p>
+                                                <span data-lang="cn">运用混凝土与原始肌理材质，隐喻城市生活的真实质感。</span>
+                                                <span data-lang="en" class="hidden">Using concrete and raw texture materials, metaphorically representing the authentic texture of urban life.</span>
+                                            </p>
+                                        </div>
+                                        <div class="principle-item">
+                                            <h4>秩序</h4>
+                                            <p>
+                                                <span data-lang="cn">提取建筑中的几何线条构建陈列系统，呼应服装剪裁的理性美学。</span>
+                                                <span data-lang="en" class="hidden">Extracting geometric lines from architecture to build display systems, echoing the rational aesthetics of garment cutting.</span>
+                                            </p>
+                                        </div>
+                                        <div class="principle-item">
+                                            <h4>实用</h4>
+                                            <p>
+                                                <span data-lang="cn">回归穿衣本质，通过功能性的动线规划，引导消费者探索"如何在秋冬舒适而体面地生活"。</span>
+                                                <span data-lang="en" class="hidden">Returning to the essence of clothing, through functional circulation planning, guiding consumers to explore "how to live comfortably and decently in autumn and winter".</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="magazine-image full-width">
+                                    <img src="https://i.postimg.cc/PPbKxNdn/uni4.jpg" alt="UNIQLO: C项目图片">
+                                </div>
+                                <div class="magazine-text conclusion">
+                                    <p>
+                                        <span data-lang="cn">空间规划、主视觉设计 (VI) 以及项目统筹。将粗野主义的建筑哲学转化为现代零售空间的语言，创造出既有力量感又充满人文关怀的商业体验。</span>
+                                        <span data-lang="en" class="hidden">Space Planning, Visual Identity Design (VI), and Project Coordination. Transforming brutalist architectural philosophy into modern retail space language, creating a commercial experience that is both powerful and full of humanistic care.</span>
+                                    </p>
+                                </div>
+                                <div class="magazine-image">
+                                    <img src="https://i.postimg.cc/F7bGR1h5/uni5.jpg" alt="UNIQLO: C项目图片">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 详情页模态框 -->
+        <div class="project-modal" id="projectModal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content">
+                <div class="modal-body" id="modalBody">
+                    <!-- 详情内容将通过 JavaScript 动态插入 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 Footer -->
+    <footer id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="cn">保持联系</span>
+                <span data-lang="en" class="hidden">Get in Touch</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-email">
+                        <a href="mailto:liuxiaotian040713@gmail.com">liuxiaotian040713@gmail.com</a>
+                    </p>
+                    <div class="social-links">
+                        <h3>
+                            <span data-lang="cn">关注我</span>
+                            <span data-lang="en" class="hidden">Follow Me</span>
+                        </h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-link" aria-label="YouTube">YouTube</a>
+                            <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                            <a href="#" class="social-link" aria-label="Bilibili">Bilibili</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll-Based Velocity Animation -->
+            <div class="velocity-scroll-container">
+                <div class="velocity-scroll">
+                    <div class="velocity-scroll-content" id="velocityScroll1">
+                        <!-- Content will be generated by JavaScript -->
+                    </div>
+                </div>
+                <div class="velocity-scroll">
+                    <div class="velocity-scroll-content velocity-scroll-reverse" id="velocityScroll2">
+                        <!-- Content will be generated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Xiaotian Liu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
